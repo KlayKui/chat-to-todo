@@ -1,4 +1,4 @@
-"""Local task store shared by the skill CLI and the loopback demo API."""
+"""Local task store shared by the skill CLI and the Relay team API."""
 import argparse
 import json
 import re
@@ -29,13 +29,17 @@ def now():
 def connect(path):
     db = sqlite3.connect(path)
     db.row_factory = sqlite3.Row
+    schema(db)
+    return db
+
+
+def schema(db):
     db.execute("""CREATE TABLE IF NOT EXISTS tasks (
         id TEXT PRIMARY KEY, group_id TEXT NOT NULL, message_id TEXT NOT NULL,
         title TEXT NOT NULL, owner_id TEXT NOT NULL, due_at TEXT NOT NULL,
         creator_id TEXT NOT NULL, status TEXT NOT NULL, version INTEGER NOT NULL,
         created_at TEXT NOT NULL, claimed_at TEXT, completed_at TEXT,
         UNIQUE(group_id, message_id))""")
-    return db
 
 
 def find(db, group, message):
@@ -44,6 +48,14 @@ def find(db, group, message):
     if row is None:
         raise Problem(404, "这条消息还没有待办")
     return dict(row)
+
+
+def transaction(db):
+    from contextlib import nullcontext
+    if db.in_transaction:
+        return nullcontext()
+    db.execute("BEGIN IMMEDIATE")
+    return db
 
 
 def create(db, data):
@@ -59,8 +71,7 @@ def create(db, data):
         fields["due_at"] = due.isoformat(timespec="seconds")
     except ValueError:
         raise Problem(400, "截止时间需要有效的日期、时间和时区") from None
-    with db:
-        db.execute("BEGIN IMMEDIATE")
+    with transaction(db):
         existing = db.execute("SELECT * FROM tasks WHERE group_id=? AND message_id=?",
                               (fields["group_id"], fields["message_id"])).fetchone()
         if existing:
@@ -83,8 +94,7 @@ def transition(db, task_id, action, data):
     if action not in moves:
         raise Problem(400, "未知操作")
     before, after, stamp = moves[action]
-    with db:
-        db.execute("BEGIN IMMEDIATE")
+    with transaction(db):
         task = db.execute("SELECT * FROM tasks WHERE id=?", (task_id,)).fetchone()
         if not task:
             raise Problem(404, "找不到待办")
@@ -99,13 +109,59 @@ def transition(db, task_id, action, data):
         return find(db, task["group_id"], task["message_id"])
 
 
+def remote(action, data):
+    """Send only explicit commands to a configured Relay workspace."""
+    import os
+    from urllib.error import HTTPError, URLError
+    from urllib.request import Request, build_opener, HTTPRedirectHandler
+    from urllib.parse import urlencode, urlsplit
+
+    class Direct(HTTPRedirectHandler):
+        def redirect_request(self, *args):
+            return None
+
+    base = os.environ.get("RELAY_URL", "http://127.0.0.1:8765").rstrip("/")
+    token = os.environ.get("RELAY_CODE")
+    url = urlsplit(base)
+    if (not token or not url.hostname or url.username or url.query or url.fragment or url.path or
+            not (url.scheme == "https" or (url.scheme == "http" and url.hostname == "127.0.0.1"))):
+        raise ValueError("检查 RELAY_CODE 和 RELAY_URL（仅 HTTPS 或本机地址）")
+    path = "/api/tasks"
+    payload = None
+    if action == "get":
+        path += "?" + urlencode({k: field(data, k) for k in ("group_id", "message_id")})
+    elif action == "create":
+        keys = ("group_id", "message_id", "title", "due_at", "owner_id")
+        payload = {**{k: field(data, k) for k in keys}, "confirmed": data.get("confirmed") is True}
+    else:
+        key = field(data, "id")
+        if not re.fullmatch("[a-f0-9]{32}", key):
+            raise ValueError("任务编号无效")
+        path += "/" + key + "/" + action
+        payload = {}
+    req = Request(base + path, None if payload is None else json.dumps(payload).encode(),
+                  {"Authorization": "Bearer " + token, "Content-Type": "application/json"})
+    try:
+        with build_opener(Direct()).open(req, timeout=10) as r:
+            return json.load(r)
+    except HTTPError as error:
+        raise ValueError(f"Relay HTTP {error.code}，请核对账号权限和原消息状态") from None
+    except URLError:
+        raise ValueError("连接 Relay 失败，请先查询原消息再决定是否重试") from None
+
+
 def main():
     parser = argparse.ArgumentParser(description="读取标准输入中的 UTF-8 JSON，操作本地待办")
     parser.add_argument("action", choices=["create", "get", "claim", "complete"])
     parser.add_argument("--db", type=Path, default=Path.home() / ".chat-to-todo" / "tasks.sqlite3")
+    parser.add_argument("--relay", action="store_true", help="使用 RELAY_URL 和 RELAY_CODE 连接团队服务")
+    parser.description = "通过标准输入 JSON 操作本地待办或 Relay 工作区"
     args = parser.parse_args()
     try:
         data = json.loads(sys.stdin.buffer.read())
+        if args.relay:
+            print(json.dumps(remote(args.action, data), ensure_ascii=False))
+            return 0
         args.db.parent.mkdir(parents=True, exist_ok=True)
         db = connect(args.db)
         if args.action == "create":

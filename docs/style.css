@@ -856,3 +856,72 @@ dialog form button {
     display: none;
   }
 }
+#roomhead h2,
+#identity b,
+.summary h2 {
+  overflow-wrap: anywhere;
+}
+#newRoom {
+  font-size: 13px;
+  padding: 2px;
+}
+.note {
+  max-height: 85px;
+  overflow: auto;
+  overflow-wrap: anywhere;
+}
+input[type="checkbox"] {
+  width: auto;
+}
+.filters {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin: 18px 0;
+}
+#problem {
+  color: #b33122;
+}
+#mentions {
+  overflow: hidden;
+  max-height: 33px;
+}
+#mentions button {
+  overflow: hidden;
+  max-width: 85px;
+  white-space: nowrap;
+}
+#toast.show {
+  max-width: 90%;
+}
+#roomhead button {
+  white-space: nowrap;
+}
+@media (max-width: 960px) {
+  #agent {
+    overflow-y: auto;
+  }
+}
+@media (max-width: 700px) {
+  .tools button {
+    padding: 5px;
+  }
+  .row {
+    flex-wrap: wrap;
+  }
+  .tools {
+    font-size: 13px;
+  }
+  #roomhead h2 {
+    max-width: 55%;
+  }
+  .taskrow small {
+    white-space: normal;
+  }
+  .taskrow {
+    flex-wrap: wrap;
+  }
+  .taskrow div {
+    flex: 1;
+  }
+}

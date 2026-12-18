@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta
       name="description"
-      content="两个可交互的企业 IM 产品原型。体验从群消息到任务协作，以及从业务事件到通知确认。"
+      content="可直接使用的群聊待办工具与通知回执工具，支持浏览器本地保存及团队自托管。"
     />
     <title>企业 IM 与智能体协作 · KlayKui 产品作品集</title>
     <style>
@@ -181,7 +181,7 @@
       </header>
       <h1>企业 IM 与智能体协作</h1>
       <p>
-        群里交代的事，谁接手了？系统发出的通知，谁还没看到？两个交互原型，分别回答这两个问题。
+        群里交代的事，谁接手了？系统发出的通知，谁还没看到？从一条消息开始，跟进任务和回执。
       </p>
       <section>
         <article>
@@ -189,7 +189,7 @@
             ><img
               src="relay.png"
               width="1360"
-              alt="接力演示界面，选中消息后可核对负责人和截止时间"
+              alt="接力团队工作区，选中消息后可核对负责人和截止时间"
           /></a>
           <div class="content">
             <div class="title">
@@ -198,12 +198,12 @@
             </div>
             <p>用一张关联原消息的任务卡片，让发起人和负责人看到相同的进度。</p>
             <ol>
-              <li>核对助手预填的回归测试任务，确认创建。</li>
-              <li>切换到陈默视角，认领并完成。</li>
-              <li>查看原消息、任务漏斗和 API 请求记录。</li>
+              <li>粘贴微信消息，确认负责人和截止时间。</li>
+              <li>筛选待办、导出日历提醒、复制进度回复。</li>
+              <li>团队版支持多人群聊、独立账号与 Skill 写回。</li>
             </ol>
             <div class="links">
-              <a href="./">体验接力 →</a
+              <a href="./">使用接力 →</a
               ><a href="https://github.com/KlayKui/chat-to-todo">源码与 Skill</a
               ><a
                 href="https://github.com/KlayKui/chat-to-todo/blob/main/chat-to-todo/references/experiment.md"
@@ -214,10 +214,7 @@
         </article>
         <article>
           <a href="https://klaykui.github.io/signal-desk/" class="preview"
-            ><img
-              src="signal.png"
-              width="1360"
-              alt="信达模拟分发后的回执和跟进队列"
+            ><img src="signal.png" width="1360" alt="信达的通知确认明细"
           /></a>
           <div class="content">
             <div class="title">
@@ -228,12 +225,12 @@
               把系统变更转成定向通知。运营人员可以检查漏发原因，只跟进需要处理的成员。
             </p>
             <ol>
-              <li>调整受众，核对名单后模拟分发。</li>
-              <li>按失败、免打扰、未读等原因分别跟进。</li>
-              <li>检查确认率和重复提醒，导出复盘记录。</li>
+              <li>导入名单，生成专属回执链接或微信文字。</li>
+              <li>批量核销回复，导出未确认名单。</li>
+              <li>自托管版支持自动回执、撤销链接与邮件投递。</li>
             </ol>
             <div class="links">
-              <a href="https://klaykui.github.io/signal-desk/">体验信达 →</a
+              <a href="https://klaykui.github.io/signal-desk/">使用信达 →</a
               ><a href="https://github.com/KlayKui/signal-desk">源码与策略</a
               ><a
                 href="https://github.com/KlayKui/signal-desk/blob/main/event.json"
@@ -244,8 +241,8 @@
         </article>
       </section>
       <footer>
-        免登录体验 · 建议使用桌面浏览器，也支持手机。<span
-          >网页使用本地规则与模拟数据，不发送真实消息。</span
+        个人版免登录，数据保存在当前浏览器。<span
+          >多人协作和自动回执请从仓库下载自托管版。</span
         >
       </footer>
     </main>

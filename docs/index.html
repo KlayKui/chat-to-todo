@@ -6,7 +6,7 @@
     <meta name="referrer" content="no-referrer" />
     <meta
       name="description"
-      content="接力 Relay · 从一条群消息发起任务，体验追问、确认、认领和进度回写。"
+      content="接力 Relay · 从一条群消息发起任务，追问、确认、认领和进度回写。"
     />
     <title>接力 Relay · 群聊转待办</title>
     <link rel="stylesheet" href="./style.css" />
@@ -28,8 +28,8 @@
       </div>
       <nav id="nav" aria-label="工作区"></nav>
       <div class="tools">
-        <span id="env"></span><button id="help">体验指南</button
-        ><button id="reset" title="重新体验" aria-label="重新体验"></button
+        <span id="env"></span><button id="help">使用说明</button
+        ><button id="account">设置</button
         ><a
           id="repo"
           aria-label="GitHub 仓库"
@@ -44,6 +44,7 @@
       <aside>
         <div class="row">
           <h2>会话</h2>
+          <button data-act="room" id="newRoom">＋ 新建</button>
           <button id="import" title="粘贴微信消息">微信导入</button>
         </div>
         <label class="search"
@@ -64,10 +65,10 @@
         <form id="composer">
           <textarea
             id="message"
-            placeholder="输入消息，或 @ 一位同事…"
+            placeholder="输入消息，或粘贴一段待办内容…"
             aria-label="输入群消息"
             rows="2"
-            maxlength="500"
+            maxlength="4000"
             required
           ></textarea>
           <div class="row">
