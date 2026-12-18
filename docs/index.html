@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="zh-CN" data-api="off">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="referrer" content="no-referrer" />
+    <meta
+      name="description"
+      content="接力 Relay · 从一条群消息发起任务，体验追问、确认、认领和进度回写。"
+    />
+    <title>接力 Relay · 群聊转待办</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <rect width="40" height="40" rx="13" fill="#5356e9" />
+          <path
+            d="M9 11h15l-6 6H9v12l6-6h7l9-9v9l-7 7h-5"
+            stroke="white"
+            stroke-width="3"
+            fill="none"
+            stroke-linejoin="round"
+          /></svg
+        >接力 <b>Relay</b>
+      </div>
+      <nav id="nav" aria-label="工作区"></nav>
+      <div class="tools">
+        <span id="env"></span><button id="help">体验指南</button
+        ><button id="reset" title="重新体验" aria-label="重新体验"></button
+        ><a
+          id="repo"
+          aria-label="GitHub 仓库"
+          href="https://github.com/KlayKui/chat-to-todo"
+          target="_blank"
+          rel="noopener"
+          >GitHub ↗</a
+        >
+      </div>
+    </header>
+    <main id="workspace">
+      <aside>
+        <div class="row">
+          <h2>会话</h2>
+          <button id="import" title="粘贴微信消息">微信导入</button>
+        </div>
+        <label class="search"
+          ><span data-icon="search"></span
+          ><input
+            type="search"
+            id="search"
+            placeholder="搜索会话或消息"
+            aria-label="搜索会话或消息"
+        /></label>
+        <div id="groups"></div>
+        <div id="sidehint"></div>
+        <div id="identity"></div>
+      </aside>
+      <section id="room">
+        <div id="roomhead"></div>
+        <div id="feed"></div>
+        <form id="composer">
+          <textarea
+            id="message"
+            placeholder="输入消息，或 @ 一位同事…"
+            aria-label="输入群消息"
+            rows="2"
+            maxlength="500"
+            required
+          ></textarea>
+          <div class="row">
+            <div id="mentions"></div>
+            <small>Enter 发送</small
+            ><button class="primary" id="send">发送</button>
+          </div>
+        </form>
+      </section>
+      <section id="agent" aria-label="任务助手"></section>
+    </main>
+    <section id="detail" hidden></section>
+    <dialog id="modal" aria-labelledby="heading"></dialog>
+    <div id="toast" role="status"></div>
+  </body>
+</html>
