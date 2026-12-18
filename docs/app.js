@@ -354,7 +354,7 @@ function feed() {
               m.id +
               '" class="convert">' +
               icon("magic") +
-              (selected === m.id ? "已选中" : "转为待办") +
+              (selected === m.id && innerWidth > 960 ? "已选中" : "转为待办") +
               "</button>") +
           "</div></article>"
         );

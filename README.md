@@ -57,4 +57,4 @@ node tests/browser.cjs
 
 示例成员及对话均为虚构。「北邮读书节复盘」参考[北京邮电大学图书馆 2025 年活动通知](https://libportal.bupt.edu.cn/a/zuixingonggao/2025/0401/4848.html)，不代表主办方实际工作记录。
 
-相关作品 · [信达 Signal Desk](https://github.com/KlayKui/signal-desk)，从业务事件生成分发名单、模拟触达并跟进未确认成员。
+相关作品 · [作品集入口](https://klaykui.github.io/chat-to-todo/portfolio.html) · [信达 Signal Desk](https://klaykui.github.io/signal-desk/)，从业务事件生成分发名单、模拟触达并跟进未确认成员。

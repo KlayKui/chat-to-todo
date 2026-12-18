@@ -27,7 +27,9 @@ const { resolve } = require("node:path");
       await click("#confirm");
       await act("switch");
       await act("advance");
+      await page.locator("#agent .claimed").waitFor();
       await act("advance");
+      await page.locator("#agent .completed").waitFor();
       assert.match(await page.locator("#agent").innerText(), /已完成/);
       await click("#agent [data-tab=stats]");
       assert.deepEqual(await page.locator(".metrics b").allTextContents(), [
