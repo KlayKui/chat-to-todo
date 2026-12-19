@@ -1,0 +1,79 @@
+{
+  "synthetic": true,
+  "candidate": true,
+  "at": "2026-12-19T04:26:17.494Z",
+  "rows": [
+    {
+      "kind": "单人提及",
+      "text": "请 @陆遥 下班前汇总本周需求",
+      "expected": "陆遥",
+      "predicted": "陆遥"
+    },
+    {
+      "kind": "单人提及",
+      "text": "@海宁，报价单由你来复核。",
+      "expected": "海宁",
+      "predicted": "海宁"
+    },
+    {
+      "kind": "单人提及",
+      "text": "安排 @宋晴 负责本次培训",
+      "expected": "宋晴",
+      "predicted": "宋晴"
+    },
+    {
+      "kind": "单人提及",
+      "text": "@顾云 请把原型同步到群里",
+      "expected": "顾云",
+      "predicted": "顾云"
+    },
+    {
+      "kind": "多人提及",
+      "text": "@齐安 负责发布，@小满 只需知悉",
+      "expected": "齐安",
+      "predicted": ""
+    },
+    {
+      "kind": "多人提及",
+      "text": "请 @安然 和 @林澈 商量一下，谁来接？",
+      "expected": "",
+      "predicted": ""
+    },
+    {
+      "kind": "多人提及",
+      "text": "@魏晨 牵头，@江月 配合整理材料",
+      "expected": "魏晨",
+      "predicted": ""
+    },
+    {
+      "kind": "多人提及",
+      "text": "@江月 @安然 两位谁能去取件？",
+      "expected": "",
+      "predicted": ""
+    },
+    {
+      "kind": "提及他人",
+      "text": "我来与 @陆遥 对一下清单",
+      "expected": "我",
+      "predicted": "我"
+    },
+    {
+      "kind": "提及他人",
+      "text": "我负责把数据同步到 @顾云 的看板",
+      "expected": "我",
+      "predicted": "顾云"
+    },
+    {
+      "kind": "提及他人",
+      "text": "麻烦转交给 @宋晴 一份副本",
+      "expected": "",
+      "predicted": ""
+    },
+    {
+      "kind": "提及他人",
+      "text": "我来跟 @小满 商量明天的议程",
+      "expected": "我",
+      "predicted": ""
+    }
+  ]
+}

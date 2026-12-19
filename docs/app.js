@@ -246,15 +246,19 @@ async function mutate(path, body, local) {
   }
 }
 function extract(m) {
-  const tagged = [...m.text.matchAll(/@([^\s，,。！!、@：:]+)/g)].map(
-    (a) => a[1],
+  const tagged = [...m.text.matchAll(/@([^\s，,。！!、@：:；;]+)/g)].map(
+    (a) => a[1].replace(/(?:（负责人）|\(负责人\))$/, ""),
   );
-  const owner =
-    tagged.length === 1 && !/(给|抄送|通知)\s*@/.test(m.text)
-      ? tagged[0]
-      : !tagged.length && /^我来/.test(m.text) && !m.imported
-        ? m.author
-        : "";
+  const self = /^我来/.test(m.text);
+  const recipient = /(?:给|抄送|通知|向|和|与)\s*@/.test(m.text);
+  let owner = "";
+  if (self) {
+    // An imported first-person statement cannot identify the original author.
+    if (!m.imported && (!tagged.length || (tagged.length === 1 && recipient)))
+      owner = m.author;
+  } else if (tagged.length === 1 && !recipient) {
+    owner = tagged[0];
+  }
   const times = [
     ...m.text.matchAll(
       /(今天|明天|后天|\d{4}-\d\d-\d\d)\s*(上午|下午|晚上|中午)?\s*([01]?\d|2[0-3])(?:[:：]([0-5]\d)|点(半|[0-5]?\d分?)?)(?!\d)/g,
@@ -281,7 +285,7 @@ function extract(m) {
     }
   }
   text = text
-    .replace(/^(@[^\s，,。！!、@：:]+[\s，,、：:]*)+/, "")
+    .replace(/^(@[^\s，,。！!、@：:；;]+[\s，,、：:；;]*)+/, "")
     .replace(/^(请|我来|麻烦)\s*/, "")
     .replace(/[。！]$/, "")
     .trim();

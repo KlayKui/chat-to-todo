@@ -1,0 +1,2937 @@
+{
+  "synthetic": true,
+  "at": "2026-12-19T04:23:01.326Z",
+  "browser": "159.0.8154.112",
+  "summary": {
+    "手动": {
+      "runs": 64,
+      "meanMs": 59.90865625000001,
+      "cases": 32,
+      "fields": 96,
+      "ready": 0,
+      "assigned": 0,
+      "changed": 0
+    },
+    "预填": {
+      "runs": 64,
+      "meanMs": 51.65009374999998,
+      "cases": 32,
+      "fields": 26,
+      "ready": 11,
+      "assigned": 20,
+      "changed": 4
+    }
+  },
+  "rows": [
+    {
+      "id": 1,
+      "kind": "单人指派",
+      "text": "@叶青 明天17:00前提交验收报告",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "提交验收报告",
+        "owner": "叶青",
+        "due": "2026-12-20T17:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 118.865
+    },
+    {
+      "id": 1,
+      "kind": "单人指派",
+      "text": "@叶青 明天17:00前提交验收报告",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "提交验收报告",
+        "owner": "叶青",
+        "due": "2026-12-20T17:00"
+      },
+      "target": {
+        "title": "提交验收报告",
+        "owner": "叶青",
+        "due": "2026-12-20T17:00"
+      },
+      "fields": [],
+      "ms": 72.587
+    },
+    {
+      "id": 2,
+      "kind": "单人指派",
+      "text": "@林桐，后天上午9点核对名单。",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "核对名单",
+        "owner": "林桐",
+        "due": "2026-12-21T09:00"
+      },
+      "target": {
+        "title": "核对名单",
+        "owner": "林桐",
+        "due": "2026-12-21T09:00"
+      },
+      "fields": [],
+      "ms": 61.422
+    },
+    {
+      "id": 2,
+      "kind": "单人指派",
+      "text": "@林桐，后天上午9点核对名单。",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "核对名单",
+        "owner": "林桐",
+        "due": "2026-12-21T09:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 83.704
+    },
+    {
+      "id": 3,
+      "kind": "单人指派",
+      "text": "@周宁 请在明天下午3点半前更新排期",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "更新排期",
+        "owner": "周宁",
+        "due": "2026-12-20T15:30"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 81.213
+    },
+    {
+      "id": 3,
+      "kind": "单人指派",
+      "text": "@周宁 请在明天下午3点半前更新排期",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "更新排期",
+        "owner": "周宁",
+        "due": "2026-12-20T15:30"
+      },
+      "target": {
+        "title": "更新排期",
+        "owner": "周宁",
+        "due": "2026-12-20T15:30"
+      },
+      "fields": [],
+      "ms": 48.918
+    },
+    {
+      "id": 4,
+      "kind": "单人指派",
+      "text": "@陈曦 明天 10：15 前同步接口变更",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "同步接口变更",
+        "owner": "陈曦",
+        "due": "2026-12-20T10:15"
+      },
+      "target": {
+        "title": "同步接口变更",
+        "owner": "陈曦",
+        "due": "2026-12-20T10:15"
+      },
+      "fields": [],
+      "ms": 58.064
+    },
+    {
+      "id": 4,
+      "kind": "单人指派",
+      "text": "@陈曦 明天 10：15 前同步接口变更",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "同步接口变更",
+        "owner": "陈曦",
+        "due": "2026-12-20T10:15"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 79.354
+    },
+    {
+      "id": 5,
+      "kind": "本人承接",
+      "text": "我来明天中午12点前更新看板",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "更新看板",
+        "owner": "我",
+        "due": "2026-12-20T12:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 87.471
+    },
+    {
+      "id": 5,
+      "kind": "本人承接",
+      "text": "我来明天中午12点前更新看板",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "更新看板",
+        "owner": "我",
+        "due": "2026-12-20T12:00"
+      },
+      "target": {
+        "title": "更新看板",
+        "owner": "我",
+        "due": "2026-12-20T12:00"
+      },
+      "fields": [],
+      "ms": 46.596
+    },
+    {
+      "id": 6,
+      "kind": "本人承接",
+      "text": "我来整理会议纪要，明天下午4点前",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "整理会议纪要，",
+        "owner": "我",
+        "due": "2026-12-20T16:00"
+      },
+      "target": {
+        "title": "整理会议纪要",
+        "owner": "我",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "title"
+      ],
+      "ms": 55.735
+    },
+    {
+      "id": 6,
+      "kind": "本人承接",
+      "text": "我来整理会议纪要，明天下午4点前",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "整理会议纪要",
+        "owner": "我",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 84.451
+    },
+    {
+      "id": 7,
+      "kind": "本人承接",
+      "text": "我来后天 18:00 前发周报",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "发周报",
+        "owner": "我",
+        "due": "2026-12-21T18:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 70.979
+    },
+    {
+      "id": 7,
+      "kind": "本人承接",
+      "text": "我来后天 18:00 前发周报",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "发周报",
+        "owner": "我",
+        "due": "2026-12-21T18:00"
+      },
+      "target": {
+        "title": "发周报",
+        "owner": "我",
+        "due": "2026-12-21T18:00"
+      },
+      "fields": [],
+      "ms": 53.103
+    },
+    {
+      "id": 8,
+      "kind": "本人承接",
+      "text": "我来明天上午10点前核实库存。",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "核实库存",
+        "owner": "我",
+        "due": "2026-12-20T10:00"
+      },
+      "target": {
+        "title": "核实库存",
+        "owner": "我",
+        "due": "2026-12-20T10:00"
+      },
+      "fields": [],
+      "ms": 47.709
+    },
+    {
+      "id": 8,
+      "kind": "本人承接",
+      "text": "我来明天上午10点前核实库存。",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "核实库存",
+        "owner": "我",
+        "due": "2026-12-20T10:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 64.446
+    },
+    {
+      "id": 9,
+      "kind": "多人提及",
+      "text": "@林桐 @周宁 明天上午9点前汇总预算",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "汇总预算",
+        "owner": "周宁",
+        "due": "2026-12-20T09:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 61.07
+    },
+    {
+      "id": 9,
+      "kind": "多人提及",
+      "text": "@林桐 @周宁 明天上午9点前汇总预算",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "汇总预算",
+        "owner": "",
+        "due": "2026-12-20T09:00"
+      },
+      "target": {
+        "title": "汇总预算",
+        "owner": "周宁",
+        "due": "2026-12-20T09:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 64.53
+    },
+    {
+      "id": 10,
+      "kind": "多人提及",
+      "text": "@陈曦、@叶青 后天12:00前核对合同",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "核对合同",
+        "owner": "",
+        "due": "2026-12-21T12:00"
+      },
+      "target": {
+        "title": "核对合同",
+        "owner": "陈曦",
+        "due": "2026-12-21T12:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 57.98
+    },
+    {
+      "id": 10,
+      "kind": "多人提及",
+      "text": "@陈曦、@叶青 后天12:00前核对合同",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "核对合同",
+        "owner": "陈曦",
+        "due": "2026-12-21T12:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 65.119
+    },
+    {
+      "id": 11,
+      "kind": "多人提及",
+      "text": "@周宁 明天 14:00 前发排期给 @林桐",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "发排期给 @林桐",
+        "owner": "周宁",
+        "due": "2026-12-20T14:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 58.113
+    },
+    {
+      "id": 11,
+      "kind": "多人提及",
+      "text": "@周宁 明天 14:00 前发排期给 @林桐",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "发排期给 @林桐",
+        "owner": "",
+        "due": "2026-12-20T14:00"
+      },
+      "target": {
+        "title": "发排期给 @林桐",
+        "owner": "周宁",
+        "due": "2026-12-20T14:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 58.729
+    },
+    {
+      "id": 12,
+      "kind": "多人提及",
+      "text": "@叶青 @陈曦 谁能明天17:00前确认场地？",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "谁能确认场地？",
+        "owner": "",
+        "due": "2026-12-20T17:00"
+      },
+      "target": {
+        "title": "确认场地",
+        "owner": "叶青",
+        "due": "2026-12-20T17:00"
+      },
+      "fields": [
+        "title",
+        "owner"
+      ],
+      "ms": 62.872
+    },
+    {
+      "id": 12,
+      "kind": "多人提及",
+      "text": "@叶青 @陈曦 谁能明天17:00前确认场地？",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "确认场地",
+        "owner": "叶青",
+        "due": "2026-12-20T17:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 63.478
+    },
+    {
+      "id": 13,
+      "kind": "无明确人选",
+      "text": "明天上午11点前更新需求池",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "更新需求池",
+        "owner": "周宁",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.279
+    },
+    {
+      "id": 13,
+      "kind": "无明确人选",
+      "text": "明天上午11点前更新需求池",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "更新需求池",
+        "owner": "",
+        "due": "2026-12-20T11:00"
+      },
+      "target": {
+        "title": "更新需求池",
+        "owner": "周宁",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 51.808
+    },
+    {
+      "id": 14,
+      "kind": "无明确人选",
+      "text": "后天下午2点前发会议邀请",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "发会议邀请",
+        "owner": "",
+        "due": "2026-12-21T14:00"
+      },
+      "target": {
+        "title": "发会议邀请",
+        "owner": "叶青",
+        "due": "2026-12-21T14:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 51.17
+    },
+    {
+      "id": 14,
+      "kind": "无明确人选",
+      "text": "后天下午2点前发会议邀请",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "发会议邀请",
+        "owner": "叶青",
+        "due": "2026-12-21T14:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 64.356
+    },
+    {
+      "id": 15,
+      "kind": "无明确人选",
+      "text": "麻烦明天 16:00 前整理数据字典。",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "整理数据字典",
+        "owner": "林桐",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 58.724
+    },
+    {
+      "id": 15,
+      "kind": "无明确人选",
+      "text": "麻烦明天 16:00 前整理数据字典。",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "整理数据字典",
+        "owner": "",
+        "due": "2026-12-20T16:00"
+      },
+      "target": {
+        "title": "整理数据字典",
+        "owner": "林桐",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 52.983
+    },
+    {
+      "id": 16,
+      "kind": "无明确人选",
+      "text": "明天中午12点前补一版原型",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "补一版原型",
+        "owner": "",
+        "due": "2026-12-20T12:00"
+      },
+      "target": {
+        "title": "补一版原型",
+        "owner": "陈曦",
+        "due": "2026-12-20T12:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 69.843
+    },
+    {
+      "id": 16,
+      "kind": "无明确人选",
+      "text": "明天中午12点前补一版原型",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "补一版原型",
+        "owner": "陈曦",
+        "due": "2026-12-20T12:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.902
+    },
+    {
+      "id": 17,
+      "kind": "时间待确认",
+      "text": "@陈曦 尽快提交用例",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "提交用例",
+        "owner": "陈曦",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 66.563
+    },
+    {
+      "id": 17,
+      "kind": "时间待确认",
+      "text": "@陈曦 尽快提交用例",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "尽快提交用例",
+        "owner": "陈曦",
+        "due": ""
+      },
+      "target": {
+        "title": "提交用例",
+        "owner": "陈曦",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "title",
+        "due"
+      ],
+      "ms": 60.406
+    },
+    {
+      "id": 18,
+      "kind": "时间待确认",
+      "text": "@叶青 明天下午安排回归",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "明天下午安排回归",
+        "owner": "叶青",
+        "due": ""
+      },
+      "target": {
+        "title": "安排回归",
+        "owner": "叶青",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "title",
+        "due"
+      ],
+      "ms": 58.539
+    },
+    {
+      "id": 18,
+      "kind": "时间待确认",
+      "text": "@叶青 明天下午安排回归",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "安排回归",
+        "owner": "叶青",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 58.007
+    },
+    {
+      "id": 19,
+      "kind": "时间待确认",
+      "text": "@林桐 确认嘉宾名单",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "确认嘉宾名单",
+        "owner": "林桐",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 58.94
+    },
+    {
+      "id": 19,
+      "kind": "时间待确认",
+      "text": "@林桐 确认嘉宾名单",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "确认嘉宾名单",
+        "owner": "林桐",
+        "due": ""
+      },
+      "target": {
+        "title": "确认嘉宾名单",
+        "owner": "林桐",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "due"
+      ],
+      "ms": 52.011
+    },
+    {
+      "id": 20,
+      "kind": "时间待确认",
+      "text": "@周宁 明天10:00或后天15:00演示方案",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "明天10:00或后天15:00演示方案",
+        "owner": "周宁",
+        "due": ""
+      },
+      "target": {
+        "title": "演示方案",
+        "owner": "周宁",
+        "due": "2026-12-21T15:00"
+      },
+      "fields": [
+        "title",
+        "due"
+      ],
+      "ms": 52.33
+    },
+    {
+      "id": 20,
+      "kind": "时间待确认",
+      "text": "@周宁 明天10:00或后天15:00演示方案",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "演示方案",
+        "owner": "周宁",
+        "due": "2026-12-21T15:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 58.352
+    },
+    {
+      "id": 21,
+      "kind": "接收人与执行人",
+      "text": "我来明天15:00前把清单发给 @叶青",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "把清单发给 @叶青",
+        "owner": "我",
+        "due": "2026-12-20T15:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 64.592
+    },
+    {
+      "id": 21,
+      "kind": "接收人与执行人",
+      "text": "我来明天15:00前把清单发给 @叶青",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "把清单发给 @叶青",
+        "owner": "",
+        "due": "2026-12-20T15:00"
+      },
+      "target": {
+        "title": "把清单发给 @叶青",
+        "owner": "我",
+        "due": "2026-12-20T15:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 51.785
+    },
+    {
+      "id": 22,
+      "kind": "接收人与执行人",
+      "text": "我来明天 11:00 前通知 @林桐",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "通知 @林桐",
+        "owner": "",
+        "due": "2026-12-20T11:00"
+      },
+      "target": {
+        "title": "通知 @林桐",
+        "owner": "我",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 59.122
+    },
+    {
+      "id": 22,
+      "kind": "接收人与执行人",
+      "text": "我来明天 11:00 前通知 @林桐",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "通知 @林桐",
+        "owner": "我",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 62.52
+    },
+    {
+      "id": 23,
+      "kind": "接收人与执行人",
+      "text": "我来后天 10:00 前向 @周宁 汇报进度",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "向 @周宁 汇报进度",
+        "owner": "我",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 66.739
+    },
+    {
+      "id": 23,
+      "kind": "接收人与执行人",
+      "text": "我来后天 10:00 前向 @周宁 汇报进度",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "向 @周宁 汇报进度",
+        "owner": "周宁",
+        "due": "2026-12-21T10:00"
+      },
+      "target": {
+        "title": "向 @周宁 汇报进度",
+        "owner": "我",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 47.502
+    },
+    {
+      "id": 24,
+      "kind": "接收人与执行人",
+      "text": "我来明天 18:00 前和 @陈曦 核对报价",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "和 @陈曦 核对报价",
+        "owner": "陈曦",
+        "due": "2026-12-20T18:00"
+      },
+      "target": {
+        "title": "和 @陈曦 核对报价",
+        "owner": "我",
+        "due": "2026-12-20T18:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 52.419
+    },
+    {
+      "id": 24,
+      "kind": "接收人与执行人",
+      "text": "我来明天 18:00 前和 @陈曦 核对报价",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "和 @陈曦 核对报价",
+        "owner": "我",
+        "due": "2026-12-20T18:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 59.071
+    },
+    {
+      "id": 25,
+      "kind": "标点与换行",
+      "text": "@叶青：明天上午9点半前回传截图",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "回传截图",
+        "owner": "叶青",
+        "due": "2026-12-20T09:30"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 57.963
+    },
+    {
+      "id": 25,
+      "kind": "标点与换行",
+      "text": "@叶青：明天上午9点半前回传截图",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "回传截图",
+        "owner": "叶青",
+        "due": "2026-12-20T09:30"
+      },
+      "target": {
+        "title": "回传截图",
+        "owner": "叶青",
+        "due": "2026-12-20T09:30"
+      },
+      "fields": [],
+      "ms": 51.535
+    },
+    {
+      "id": 26,
+      "kind": "标点与换行",
+      "text": "@林桐\n后天 15:45 前核对账单",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "核对账单",
+        "owner": "林桐",
+        "due": "2026-12-21T15:45"
+      },
+      "target": {
+        "title": "核对账单",
+        "owner": "林桐",
+        "due": "2026-12-21T15:45"
+      },
+      "fields": [],
+      "ms": 51.003
+    },
+    {
+      "id": 26,
+      "kind": "标点与换行",
+      "text": "@林桐\n后天 15:45 前核对账单",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "核对账单",
+        "owner": "林桐",
+        "due": "2026-12-21T15:45"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.206
+    },
+    {
+      "id": 27,
+      "kind": "标点与换行",
+      "text": "@陈曦；明天 13:00 前更新文档",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "更新文档",
+        "owner": "陈曦",
+        "due": "2026-12-20T13:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.591
+    },
+    {
+      "id": 27,
+      "kind": "标点与换行",
+      "text": "@陈曦；明天 13:00 前更新文档",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "",
+        "owner": "陈曦；明天",
+        "due": "2026-12-20T13:00"
+      },
+      "target": {
+        "title": "更新文档",
+        "owner": "陈曦",
+        "due": "2026-12-20T13:00"
+      },
+      "fields": [
+        "title",
+        "owner"
+      ],
+      "ms": 52.559
+    },
+    {
+      "id": 28,
+      "kind": "标点与换行",
+      "text": "@周宁（负责人） 明天 17:30 前确认发版",
+      "imported": false,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "确认发版",
+        "owner": "周宁（负责人）",
+        "due": "2026-12-20T17:30"
+      },
+      "target": {
+        "title": "确认发版",
+        "owner": "周宁",
+        "due": "2026-12-20T17:30"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 51.758
+    },
+    {
+      "id": 28,
+      "kind": "标点与换行",
+      "text": "@周宁（负责人） 明天 17:30 前确认发版",
+      "imported": false,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "确认发版",
+        "owner": "周宁",
+        "due": "2026-12-20T17:30"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 50.434
+    },
+    {
+      "id": 29,
+      "kind": "导入消息",
+      "text": "我来明天 14:30 前提交清单",
+      "imported": true,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "提交清单",
+        "owner": "叶青",
+        "due": "2026-12-20T14:30"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 51.472
+    },
+    {
+      "id": 29,
+      "kind": "导入消息",
+      "text": "我来明天 14:30 前提交清单",
+      "imported": true,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "提交清单",
+        "owner": "",
+        "due": "2026-12-20T14:30"
+      },
+      "target": {
+        "title": "提交清单",
+        "owner": "叶青",
+        "due": "2026-12-20T14:30"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 45.577
+    },
+    {
+      "id": 30,
+      "kind": "导入消息",
+      "text": "@陈曦 后天 16:00 前发复盘",
+      "imported": true,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "发复盘",
+        "owner": "陈曦",
+        "due": "2026-12-21T16:00"
+      },
+      "target": {
+        "title": "发复盘",
+        "owner": "陈曦",
+        "due": "2026-12-21T16:00"
+      },
+      "fields": [],
+      "ms": 45.984
+    },
+    {
+      "id": 30,
+      "kind": "导入消息",
+      "text": "@陈曦 后天 16:00 前发复盘",
+      "imported": true,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "发复盘",
+        "owner": "陈曦",
+        "due": "2026-12-21T16:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 50.641
+    },
+    {
+      "id": 31,
+      "kind": "导入消息",
+      "text": "我来后天上午10点前复核样品",
+      "imported": true,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "复核样品",
+        "owner": "林桐",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.154
+    },
+    {
+      "id": 31,
+      "kind": "导入消息",
+      "text": "我来后天上午10点前复核样品",
+      "imported": true,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "复核样品",
+        "owner": "",
+        "due": "2026-12-21T10:00"
+      },
+      "target": {
+        "title": "复核样品",
+        "owner": "林桐",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 46.093
+    },
+    {
+      "id": 32,
+      "kind": "导入消息",
+      "text": "@周宁 明天晚上8点前交稿",
+      "imported": true,
+      "round": 1,
+      "mode": "预填",
+      "initial": {
+        "title": "交稿",
+        "owner": "周宁",
+        "due": "2026-12-20T20:00"
+      },
+      "target": {
+        "title": "交稿",
+        "owner": "周宁",
+        "due": "2026-12-20T20:00"
+      },
+      "fields": [],
+      "ms": 45.361
+    },
+    {
+      "id": 32,
+      "kind": "导入消息",
+      "text": "@周宁 明天晚上8点前交稿",
+      "imported": true,
+      "round": 1,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "交稿",
+        "owner": "周宁",
+        "due": "2026-12-20T20:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 57.094
+    },
+    {
+      "id": 1,
+      "kind": "单人指派",
+      "text": "@叶青 明天17:00前提交验收报告",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "提交验收报告",
+        "owner": "叶青",
+        "due": "2026-12-20T17:00"
+      },
+      "target": {
+        "title": "提交验收报告",
+        "owner": "叶青",
+        "due": "2026-12-20T17:00"
+      },
+      "fields": [],
+      "ms": 45.18
+    },
+    {
+      "id": 1,
+      "kind": "单人指派",
+      "text": "@叶青 明天17:00前提交验收报告",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "提交验收报告",
+        "owner": "叶青",
+        "due": "2026-12-20T17:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 50.979
+    },
+    {
+      "id": 2,
+      "kind": "单人指派",
+      "text": "@林桐，后天上午9点核对名单。",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "核对名单",
+        "owner": "林桐",
+        "due": "2026-12-21T09:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.652
+    },
+    {
+      "id": 2,
+      "kind": "单人指派",
+      "text": "@林桐，后天上午9点核对名单。",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "核对名单",
+        "owner": "林桐",
+        "due": "2026-12-21T09:00"
+      },
+      "target": {
+        "title": "核对名单",
+        "owner": "林桐",
+        "due": "2026-12-21T09:00"
+      },
+      "fields": [],
+      "ms": 49.617
+    },
+    {
+      "id": 3,
+      "kind": "单人指派",
+      "text": "@周宁 请在明天下午3点半前更新排期",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "更新排期",
+        "owner": "周宁",
+        "due": "2026-12-20T15:30"
+      },
+      "target": {
+        "title": "更新排期",
+        "owner": "周宁",
+        "due": "2026-12-20T15:30"
+      },
+      "fields": [],
+      "ms": 44.174
+    },
+    {
+      "id": 3,
+      "kind": "单人指派",
+      "text": "@周宁 请在明天下午3点半前更新排期",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "更新排期",
+        "owner": "周宁",
+        "due": "2026-12-20T15:30"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 54.252
+    },
+    {
+      "id": 4,
+      "kind": "单人指派",
+      "text": "@陈曦 明天 10：15 前同步接口变更",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "同步接口变更",
+        "owner": "陈曦",
+        "due": "2026-12-20T10:15"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 63.895
+    },
+    {
+      "id": 4,
+      "kind": "单人指派",
+      "text": "@陈曦 明天 10：15 前同步接口变更",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "同步接口变更",
+        "owner": "陈曦",
+        "due": "2026-12-20T10:15"
+      },
+      "target": {
+        "title": "同步接口变更",
+        "owner": "陈曦",
+        "due": "2026-12-20T10:15"
+      },
+      "fields": [],
+      "ms": 47.029
+    },
+    {
+      "id": 5,
+      "kind": "本人承接",
+      "text": "我来明天中午12点前更新看板",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "更新看板",
+        "owner": "我",
+        "due": "2026-12-20T12:00"
+      },
+      "target": {
+        "title": "更新看板",
+        "owner": "我",
+        "due": "2026-12-20T12:00"
+      },
+      "fields": [],
+      "ms": 47.586
+    },
+    {
+      "id": 5,
+      "kind": "本人承接",
+      "text": "我来明天中午12点前更新看板",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "更新看板",
+        "owner": "我",
+        "due": "2026-12-20T12:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 57.9
+    },
+    {
+      "id": 6,
+      "kind": "本人承接",
+      "text": "我来整理会议纪要，明天下午4点前",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "整理会议纪要",
+        "owner": "我",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 63.895
+    },
+    {
+      "id": 6,
+      "kind": "本人承接",
+      "text": "我来整理会议纪要，明天下午4点前",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "整理会议纪要，",
+        "owner": "我",
+        "due": "2026-12-20T16:00"
+      },
+      "target": {
+        "title": "整理会议纪要",
+        "owner": "我",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "title"
+      ],
+      "ms": 45.413
+    },
+    {
+      "id": 7,
+      "kind": "本人承接",
+      "text": "我来后天 18:00 前发周报",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "发周报",
+        "owner": "我",
+        "due": "2026-12-21T18:00"
+      },
+      "target": {
+        "title": "发周报",
+        "owner": "我",
+        "due": "2026-12-21T18:00"
+      },
+      "fields": [],
+      "ms": 50.308
+    },
+    {
+      "id": 7,
+      "kind": "本人承接",
+      "text": "我来后天 18:00 前发周报",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "发周报",
+        "owner": "我",
+        "due": "2026-12-21T18:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 63.795
+    },
+    {
+      "id": 8,
+      "kind": "本人承接",
+      "text": "我来明天上午10点前核实库存。",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "核实库存",
+        "owner": "我",
+        "due": "2026-12-20T10:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 56.688
+    },
+    {
+      "id": 8,
+      "kind": "本人承接",
+      "text": "我来明天上午10点前核实库存。",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "核实库存",
+        "owner": "我",
+        "due": "2026-12-20T10:00"
+      },
+      "target": {
+        "title": "核实库存",
+        "owner": "我",
+        "due": "2026-12-20T10:00"
+      },
+      "fields": [],
+      "ms": 44.32
+    },
+    {
+      "id": 9,
+      "kind": "多人提及",
+      "text": "@林桐 @周宁 明天上午9点前汇总预算",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "汇总预算",
+        "owner": "",
+        "due": "2026-12-20T09:00"
+      },
+      "target": {
+        "title": "汇总预算",
+        "owner": "周宁",
+        "due": "2026-12-20T09:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 56.799
+    },
+    {
+      "id": 9,
+      "kind": "多人提及",
+      "text": "@林桐 @周宁 明天上午9点前汇总预算",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "汇总预算",
+        "owner": "周宁",
+        "due": "2026-12-20T09:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 63.335
+    },
+    {
+      "id": 10,
+      "kind": "多人提及",
+      "text": "@陈曦、@叶青 后天12:00前核对合同",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "核对合同",
+        "owner": "陈曦",
+        "due": "2026-12-21T12:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 51.766
+    },
+    {
+      "id": 10,
+      "kind": "多人提及",
+      "text": "@陈曦、@叶青 后天12:00前核对合同",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "核对合同",
+        "owner": "",
+        "due": "2026-12-21T12:00"
+      },
+      "target": {
+        "title": "核对合同",
+        "owner": "陈曦",
+        "due": "2026-12-21T12:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 46.116
+    },
+    {
+      "id": 11,
+      "kind": "多人提及",
+      "text": "@周宁 明天 14:00 前发排期给 @林桐",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "发排期给 @林桐",
+        "owner": "",
+        "due": "2026-12-20T14:00"
+      },
+      "target": {
+        "title": "发排期给 @林桐",
+        "owner": "周宁",
+        "due": "2026-12-20T14:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 51.403
+    },
+    {
+      "id": 11,
+      "kind": "多人提及",
+      "text": "@周宁 明天 14:00 前发排期给 @林桐",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "发排期给 @林桐",
+        "owner": "周宁",
+        "due": "2026-12-20T14:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 48.913
+    },
+    {
+      "id": 12,
+      "kind": "多人提及",
+      "text": "@叶青 @陈曦 谁能明天17:00前确认场地？",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "确认场地",
+        "owner": "叶青",
+        "due": "2026-12-20T17:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 63.2
+    },
+    {
+      "id": 12,
+      "kind": "多人提及",
+      "text": "@叶青 @陈曦 谁能明天17:00前确认场地？",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "谁能确认场地？",
+        "owner": "",
+        "due": "2026-12-20T17:00"
+      },
+      "target": {
+        "title": "确认场地",
+        "owner": "叶青",
+        "due": "2026-12-20T17:00"
+      },
+      "fields": [
+        "title",
+        "owner"
+      ],
+      "ms": 57.191
+    },
+    {
+      "id": 13,
+      "kind": "无明确人选",
+      "text": "明天上午11点前更新需求池",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "更新需求池",
+        "owner": "",
+        "due": "2026-12-20T11:00"
+      },
+      "target": {
+        "title": "更新需求池",
+        "owner": "周宁",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 57.338
+    },
+    {
+      "id": 13,
+      "kind": "无明确人选",
+      "text": "明天上午11点前更新需求池",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "更新需求池",
+        "owner": "周宁",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 51.717
+    },
+    {
+      "id": 14,
+      "kind": "无明确人选",
+      "text": "后天下午2点前发会议邀请",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "发会议邀请",
+        "owner": "叶青",
+        "due": "2026-12-21T14:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.156
+    },
+    {
+      "id": 14,
+      "kind": "无明确人选",
+      "text": "后天下午2点前发会议邀请",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "发会议邀请",
+        "owner": "",
+        "due": "2026-12-21T14:00"
+      },
+      "target": {
+        "title": "发会议邀请",
+        "owner": "叶青",
+        "due": "2026-12-21T14:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 45.937
+    },
+    {
+      "id": 15,
+      "kind": "无明确人选",
+      "text": "麻烦明天 16:00 前整理数据字典。",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "整理数据字典",
+        "owner": "",
+        "due": "2026-12-20T16:00"
+      },
+      "target": {
+        "title": "整理数据字典",
+        "owner": "林桐",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 45.448
+    },
+    {
+      "id": 15,
+      "kind": "无明确人选",
+      "text": "麻烦明天 16:00 前整理数据字典。",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "整理数据字典",
+        "owner": "林桐",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 51.869
+    },
+    {
+      "id": 16,
+      "kind": "无明确人选",
+      "text": "明天中午12点前补一版原型",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "补一版原型",
+        "owner": "陈曦",
+        "due": "2026-12-20T12:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 53.751
+    },
+    {
+      "id": 16,
+      "kind": "无明确人选",
+      "text": "明天中午12点前补一版原型",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "补一版原型",
+        "owner": "",
+        "due": "2026-12-20T12:00"
+      },
+      "target": {
+        "title": "补一版原型",
+        "owner": "陈曦",
+        "due": "2026-12-20T12:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 50.992
+    },
+    {
+      "id": 17,
+      "kind": "时间待确认",
+      "text": "@陈曦 尽快提交用例",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "尽快提交用例",
+        "owner": "陈曦",
+        "due": ""
+      },
+      "target": {
+        "title": "提交用例",
+        "owner": "陈曦",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "title",
+        "due"
+      ],
+      "ms": 51.707
+    },
+    {
+      "id": 17,
+      "kind": "时间待确认",
+      "text": "@陈曦 尽快提交用例",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "提交用例",
+        "owner": "陈曦",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 58.682
+    },
+    {
+      "id": 18,
+      "kind": "时间待确认",
+      "text": "@叶青 明天下午安排回归",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "安排回归",
+        "owner": "叶青",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.794
+    },
+    {
+      "id": 18,
+      "kind": "时间待确认",
+      "text": "@叶青 明天下午安排回归",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "明天下午安排回归",
+        "owner": "叶青",
+        "due": ""
+      },
+      "target": {
+        "title": "安排回归",
+        "owner": "叶青",
+        "due": "2026-12-20T16:00"
+      },
+      "fields": [
+        "title",
+        "due"
+      ],
+      "ms": 52.084
+    },
+    {
+      "id": 19,
+      "kind": "时间待确认",
+      "text": "@林桐 确认嘉宾名单",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "确认嘉宾名单",
+        "owner": "林桐",
+        "due": ""
+      },
+      "target": {
+        "title": "确认嘉宾名单",
+        "owner": "林桐",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "due"
+      ],
+      "ms": 51.307
+    },
+    {
+      "id": 19,
+      "kind": "时间待确认",
+      "text": "@林桐 确认嘉宾名单",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "确认嘉宾名单",
+        "owner": "林桐",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 51.95
+    },
+    {
+      "id": 20,
+      "kind": "时间待确认",
+      "text": "@周宁 明天10:00或后天15:00演示方案",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "演示方案",
+        "owner": "周宁",
+        "due": "2026-12-21T15:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 54.302
+    },
+    {
+      "id": 20,
+      "kind": "时间待确认",
+      "text": "@周宁 明天10:00或后天15:00演示方案",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "明天10:00或后天15:00演示方案",
+        "owner": "周宁",
+        "due": ""
+      },
+      "target": {
+        "title": "演示方案",
+        "owner": "周宁",
+        "due": "2026-12-21T15:00"
+      },
+      "fields": [
+        "title",
+        "due"
+      ],
+      "ms": 51.85
+    },
+    {
+      "id": 21,
+      "kind": "接收人与执行人",
+      "text": "我来明天15:00前把清单发给 @叶青",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "把清单发给 @叶青",
+        "owner": "",
+        "due": "2026-12-20T15:00"
+      },
+      "target": {
+        "title": "把清单发给 @叶青",
+        "owner": "我",
+        "due": "2026-12-20T15:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 46.074
+    },
+    {
+      "id": 21,
+      "kind": "接收人与执行人",
+      "text": "我来明天15:00前把清单发给 @叶青",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "把清单发给 @叶青",
+        "owner": "我",
+        "due": "2026-12-20T15:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.463
+    },
+    {
+      "id": 22,
+      "kind": "接收人与执行人",
+      "text": "我来明天 11:00 前通知 @林桐",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "通知 @林桐",
+        "owner": "我",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.032
+    },
+    {
+      "id": 22,
+      "kind": "接收人与执行人",
+      "text": "我来明天 11:00 前通知 @林桐",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "通知 @林桐",
+        "owner": "",
+        "due": "2026-12-20T11:00"
+      },
+      "target": {
+        "title": "通知 @林桐",
+        "owner": "我",
+        "due": "2026-12-20T11:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 45.944
+    },
+    {
+      "id": 23,
+      "kind": "接收人与执行人",
+      "text": "我来后天 10:00 前向 @周宁 汇报进度",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "向 @周宁 汇报进度",
+        "owner": "周宁",
+        "due": "2026-12-21T10:00"
+      },
+      "target": {
+        "title": "向 @周宁 汇报进度",
+        "owner": "我",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 51.79
+    },
+    {
+      "id": 23,
+      "kind": "接收人与执行人",
+      "text": "我来后天 10:00 前向 @周宁 汇报进度",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "向 @周宁 汇报进度",
+        "owner": "我",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 57.397
+    },
+    {
+      "id": 24,
+      "kind": "接收人与执行人",
+      "text": "我来明天 18:00 前和 @陈曦 核对报价",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "和 @陈曦 核对报价",
+        "owner": "我",
+        "due": "2026-12-20T18:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 51.82
+    },
+    {
+      "id": 24,
+      "kind": "接收人与执行人",
+      "text": "我来明天 18:00 前和 @陈曦 核对报价",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "和 @陈曦 核对报价",
+        "owner": "陈曦",
+        "due": "2026-12-20T18:00"
+      },
+      "target": {
+        "title": "和 @陈曦 核对报价",
+        "owner": "我",
+        "due": "2026-12-20T18:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 46.159
+    },
+    {
+      "id": 25,
+      "kind": "标点与换行",
+      "text": "@叶青：明天上午9点半前回传截图",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "回传截图",
+        "owner": "叶青",
+        "due": "2026-12-20T09:30"
+      },
+      "target": {
+        "title": "回传截图",
+        "owner": "叶青",
+        "due": "2026-12-20T09:30"
+      },
+      "fields": [],
+      "ms": 42.957
+    },
+    {
+      "id": 25,
+      "kind": "标点与换行",
+      "text": "@叶青：明天上午9点半前回传截图",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "回传截图",
+        "owner": "叶青",
+        "due": "2026-12-20T09:30"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 53.06
+    },
+    {
+      "id": 26,
+      "kind": "标点与换行",
+      "text": "@林桐\n后天 15:45 前核对账单",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "核对账单",
+        "owner": "林桐",
+        "due": "2026-12-21T15:45"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.928
+    },
+    {
+      "id": 26,
+      "kind": "标点与换行",
+      "text": "@林桐\n后天 15:45 前核对账单",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "核对账单",
+        "owner": "林桐",
+        "due": "2026-12-21T15:45"
+      },
+      "target": {
+        "title": "核对账单",
+        "owner": "林桐",
+        "due": "2026-12-21T15:45"
+      },
+      "fields": [],
+      "ms": 45.73
+    },
+    {
+      "id": 27,
+      "kind": "标点与换行",
+      "text": "@陈曦；明天 13:00 前更新文档",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "",
+        "owner": "陈曦；明天",
+        "due": "2026-12-20T13:00"
+      },
+      "target": {
+        "title": "更新文档",
+        "owner": "陈曦",
+        "due": "2026-12-20T13:00"
+      },
+      "fields": [
+        "title",
+        "owner"
+      ],
+      "ms": 57.52
+    },
+    {
+      "id": 27,
+      "kind": "标点与换行",
+      "text": "@陈曦；明天 13:00 前更新文档",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "更新文档",
+        "owner": "陈曦",
+        "due": "2026-12-20T13:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 57.227
+    },
+    {
+      "id": 28,
+      "kind": "标点与换行",
+      "text": "@周宁（负责人） 明天 17:30 前确认发版",
+      "imported": false,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "确认发版",
+        "owner": "周宁",
+        "due": "2026-12-20T17:30"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 51.821
+    },
+    {
+      "id": 28,
+      "kind": "标点与换行",
+      "text": "@周宁（负责人） 明天 17:30 前确认发版",
+      "imported": false,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "确认发版",
+        "owner": "周宁（负责人）",
+        "due": "2026-12-20T17:30"
+      },
+      "target": {
+        "title": "确认发版",
+        "owner": "周宁",
+        "due": "2026-12-20T17:30"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 52.44
+    },
+    {
+      "id": 29,
+      "kind": "导入消息",
+      "text": "我来明天 14:30 前提交清单",
+      "imported": true,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "提交清单",
+        "owner": "",
+        "due": "2026-12-20T14:30"
+      },
+      "target": {
+        "title": "提交清单",
+        "owner": "叶青",
+        "due": "2026-12-20T14:30"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 49.312
+    },
+    {
+      "id": 29,
+      "kind": "导入消息",
+      "text": "我来明天 14:30 前提交清单",
+      "imported": true,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "提交清单",
+        "owner": "叶青",
+        "due": "2026-12-20T14:30"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 57.312
+    },
+    {
+      "id": 30,
+      "kind": "导入消息",
+      "text": "@陈曦 后天 16:00 前发复盘",
+      "imported": true,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "发复盘",
+        "owner": "陈曦",
+        "due": "2026-12-21T16:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 57.099
+    },
+    {
+      "id": 30,
+      "kind": "导入消息",
+      "text": "@陈曦 后天 16:00 前发复盘",
+      "imported": true,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "发复盘",
+        "owner": "陈曦",
+        "due": "2026-12-21T16:00"
+      },
+      "target": {
+        "title": "发复盘",
+        "owner": "陈曦",
+        "due": "2026-12-21T16:00"
+      },
+      "fields": [],
+      "ms": 39.642
+    },
+    {
+      "id": 31,
+      "kind": "导入消息",
+      "text": "我来后天上午10点前复核样品",
+      "imported": true,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "复核样品",
+        "owner": "",
+        "due": "2026-12-21T10:00"
+      },
+      "target": {
+        "title": "复核样品",
+        "owner": "林桐",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "owner"
+      ],
+      "ms": 52.87
+    },
+    {
+      "id": 31,
+      "kind": "导入消息",
+      "text": "我来后天上午10点前复核样品",
+      "imported": true,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "复核样品",
+        "owner": "林桐",
+        "due": "2026-12-21T10:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 52.87
+    },
+    {
+      "id": 32,
+      "kind": "导入消息",
+      "text": "@周宁 明天晚上8点前交稿",
+      "imported": true,
+      "round": 2,
+      "mode": "手动",
+      "initial": {
+        "title": "",
+        "owner": "",
+        "due": ""
+      },
+      "target": {
+        "title": "交稿",
+        "owner": "周宁",
+        "due": "2026-12-20T20:00"
+      },
+      "fields": [
+        "title",
+        "owner",
+        "due"
+      ],
+      "ms": 53.771
+    },
+    {
+      "id": 32,
+      "kind": "导入消息",
+      "text": "@周宁 明天晚上8点前交稿",
+      "imported": true,
+      "round": 2,
+      "mode": "预填",
+      "initial": {
+        "title": "交稿",
+        "owner": "周宁",
+        "due": "2026-12-20T20:00"
+      },
+      "target": {
+        "title": "交稿",
+        "owner": "周宁",
+        "due": "2026-12-20T20:00"
+      },
+      "fields": [],
+      "ms": 45.336
+    }
+  ]
+}
